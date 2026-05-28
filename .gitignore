@@ -1,0 +1,26 @@
+# Python
+
+**pycache**/
+*.py[cod]
+
+# Virtual environment
+
+venv/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# IDE
+
+.vscode/
+.idea/
+
+# Logs
+
+*.log
+
+# OS
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+{
+  "img_size": 224,
+  "preprocessing": "divide_by_255",
+  "channels": "RGB"
+}

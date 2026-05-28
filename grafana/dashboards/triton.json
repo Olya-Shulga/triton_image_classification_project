@@ -1,0 +1,58 @@
+{
+  "annotations": {
+    "list": []
+  },
+  "editable": true,
+  "panels": [
+    {
+      "datasource": {
+        "type": "prometheus",
+        "uid": "Prometheus"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 0,
+        "y": 0
+      },
+      "id": 1,
+      "targets": [
+        {
+          "expr": "nv_inference_request_success",
+          "refId": "A"
+        }
+      ],
+      "title": "Triton successful inference requests",
+      "type": "timeseries"
+    },
+    {
+      "datasource": {
+        "type": "prometheus",
+        "uid": "Prometheus"
+      },
+      "gridPos": {
+        "h": 8,
+        "w": 12,
+        "x": 12,
+        "y": 0
+      },
+      "id": 2,
+      "targets": [
+        {
+          "expr": "nv_inference_count",
+          "refId": "A"
+        }
+      ],
+      "title": "Triton inference count",
+      "type": "timeseries"
+    }
+  ],
+  "schemaVersion": 39,
+  "title": "NVIDIA Triton Monitoring",
+  "uid": "triton-monitoring",
+  "version": 1,
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  }
+}
